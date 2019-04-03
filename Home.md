@@ -20,9 +20,9 @@ Então basta abrir esse arquivo posteriormente e verificar as mensagens que fica
 
 Favor notar que algumas palavras estão escritas incorretamente de propósito, para forçar o sistema de TTS (Text-To-Speech) a pronunciá-las o melhor possível. Alguns exemplos:
 
-estrêla
-galácsiaa
-platafórma
-pôsto
+* estrêla
+* galácsiaa
+* platafórma
+* pôsto
 
 Voem por aí com o EDDI ativado, relatem os problemas que encontrarem e vamos melhorar os scripts aos poucos.

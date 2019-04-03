@@ -13,6 +13,7 @@ Por favor, visto que os problemas da tradução não são de responsabilidade da
 Uma dica bastante útil para quem quiser VER as mensagens que o EDDI gera, é ativar uma função em que ele salva todos os textos em um arquivo. Isso facilita muito para você me dizer exatamente o que está errado.
 
 1- Com o EDDI rodando, escolha a aba **Relator de Fala**
+
 2- Marque a opção **Escrever cópias de texto da fala no arquivo %APPDATA%\EDDI\speechresponder.out**
 
 Então basta abrir esse arquivo posteriormente e verificar as mensagens que ficaram com algum problema e enviar-me.
